@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="William Chiang 的個人數位名片">
+  <title>William Chiang | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">W<span>.</span></a>
+    <nav aria-label="頁面導覽"><a href="#about" data-i18n="navAbout">關於</a><a href="#rhythm" data-i18n="navLife">日常</a><a href="#contact" data-i18n="navContact">聯絡</a></nav>
+    <div class="header-tools"><button class="lang-button" id="languageToggle" type="button" aria-label="Switch language">EN</button><button class="theme-button" id="themeToggle" type="button" aria-label="切換淺色主題"><span class="theme-dot"></span><span data-i18n="themeLabel">石墨</span></button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-light light-a"></div><div class="hero-light light-b"></div>
+      <p class="overline" data-i18n="heroOverline">PERSONAL PROFILE / 2026</p>
+      <h1>William<br><span>Chiang</span></h1>
+      <p class="hero-motto" data-i18n="mottoValue" style="position:relative;z-index:1;max-width:430px;margin:34px 0 0;padding-left:16px;border-left:2px solid var(--accent);color:var(--text);font-size:clamp(13px,1.5vw,16px);line-height:1.6;font-weight:500;letter-spacing:.01em">Don't cry because it's over, smile because it happened.</p>
+      <div class="hero-bottom"><p data-i18n="heroIntro">早安，我是江威璉。<br>正在用熱情，讓每一天發出自己的光。</p><a class="round-link" href="#about" aria-label="向下瀏覽"><span>↓</span></a></div>
+      <div class="hero-orbit orbit-1" aria-hidden="true"></div><div class="hero-orbit orbit-2" aria-hidden="true"></div>
+    </section>
+    <section class="statement" id="about">
+      <p class="section-kicker">01 <span data-i18n="aboutKicker">ABOUT WILLIAM</span></p>
+      <h2 data-i18n="aboutTitle">每一次發球。<br>都是重新專注的開始。</h2>
+      <div class="statement-grid"><p data-i18n="aboutText">我是 William Chiang，目前就讀高中，畢業於台中一中。喜歡在球場上突破昨天，也享受和隊友一起把每一球打好的過程。</p><dl><div><dt data-i18n="schoolLabel">學校</dt><dd data-i18n="schoolValue">台中一中</dd></div><div><dt data-i18n="cityLabel">據點</dt><dd data-i18n="cityValue">台中，台灣</dd></div><div><dt data-i18n="mottoLabel">座右銘</dt><dd data-i18n="mottoValue">Don't cry because it's over, smile because it happened.</dd></div></dl></div>
+    </section>
+    <section class="showcase" id="rhythm">
+      <div class="showcase-heading"><p class="section-kicker">02 <span data-i18n="lifeKicker">ON THE COURT</span></p><h2 data-i18n="lifeTitle">四種球類。<br>同一份熱愛。</h2></div>
+      <article class="feature-card running-card"><div class="image-wrap"><img src="https://images.unsplash.com/photo-1728908053186-54a888346f82?auto=format&fit=crop&w=1600&q=85" alt="夜間運動場" loading="lazy"></div><div class="feature-copy"><p class="card-index">01 / TEAM PLAY</p><h3 data-i18n="sportTitle">羽球與排球，<br>默契的練習。</h3><p data-i18n="sportText">一個講究瞬間反應，一個需要彼此信任。每次在場上，我都在練習把節奏交給團隊。</p><div class="metric"><strong>02</strong><span data-i18n="pace">羽球・排球</span></div></div></article>
+      <article class="feature-card violin-card"><div class="image-wrap"><img src="https://images.unsplash.com/photo-1719597256454-a8571794c3c5?auto=format&fit=crop&w=1600&q=85" alt="網球場上的網球" loading="lazy"></div><div class="feature-copy"><p class="card-index">02 / PRECISION</p><h3 data-i18n="musicTitle">網球與桌球，<br>精準的較量。</h3><p data-i18n="musicText">速度很快，心要更穩。每一個落點與旋轉，都讓我享受思考和反應同時發生的瞬間。</p><div class="metric"><strong>02</strong><span data-i18n="tempo">網球・桌球</span></div></div></article>
+    </section>
+    <section class="numbers"><p class="section-kicker">03 <span data-i18n="numbersKicker">QUICK FACTS</span></p><div class="number-grid"><div><strong data-count="4">0</strong><span data-i18n="fact1">喜歡的球類運動</span></div><div><strong data-count="12">0</strong><span data-i18n="fact2">完成的校園專題</span></div><div><strong data-count="3">0</strong><span data-i18n="fact3">每週運動日</span></div></div></section>
+    <section class="contact" id="contact"><div><p class="section-kicker">04 <span data-i18n="contactKicker">LET'S CONNECT</span></p><h2 data-i18n="contactTitle">下一段對話，<br>從這裡開始。</h2></div><div class="contact-links"><a href="mailto:william@example.com">william@example.com <span>↗</span></a><a href="https://www.instagram.com/williamchiang1214" target="_blank" rel="noreferrer">IG / @williamchiang1214 <span>↗</span></a><a href="https://line.me" target="_blank" rel="noreferrer">LINE / william.c <span>↗</span></a></div></section>
+  </main>
+  <footer><span>© 2026 WILLIAM CHIANG</span><span data-i18n="footer">台中，台灣</span><a href="#home" aria-label="回到頂端">↑</a></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="script.js"></script>
+</body>
+</html>
